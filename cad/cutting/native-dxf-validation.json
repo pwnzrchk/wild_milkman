@@ -1,0 +1,12 @@
+[
+  {
+    "file": "lower-enclosure-3mm.dxf",
+    "native_read": true,
+    "closed_contours": 37,
+    "bounds_mm": [
+      520.0,
+      300.0,
+      0.0
+    ]
+  }
+]

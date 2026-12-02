@@ -1,0 +1,102 @@
+[
+  {
+    "file": "Нижний_корпус.FCStd",
+    "bytes": 96142,
+    "sha256": "939c6a506eecd642349c2340001a0f14a24d5f66b969583abc5dfb44efb652f4"
+  },
+  {
+    "file": "Нижний_корпус.step",
+    "bytes": 1843369,
+    "sha256": "7d808fa04309c679d9570f27caed9f72988822bcaa71907fac5d3452157ff3d0"
+  },
+  {
+    "file": "Нижний_корпус_резка.dxf",
+    "bytes": 31066,
+    "sha256": "8b64aa37cef7a1c44e5cac8592fc3f8d34dc075a6249b2aa99ddbe59bae74fc0"
+  },
+  {
+    "file": "Нижний_корпус_резка.svg",
+    "bytes": 15340,
+    "sha256": "35ec5a61da4144ae8cc42399f400bf9509e2f65465aa8631ca58815c58eefeb1"
+  },
+  {
+    "file": "Схема_деталей.png",
+    "bytes": 94909,
+    "sha256": "76c10c37637b946e635c744b0a9716df47c64db0a2d3a48c2fc3d01eef097623"
+  },
+  {
+    "file": "Проверка_пазов.png",
+    "bytes": 57456,
+    "sha256": "bd809bc49a2531861702c043784cf983ec069374ba7c02cbb3c40dfdbb20c9d2"
+  },
+  {
+    "file": "ПРОЧИТАТЬ.md",
+    "bytes": 7869,
+    "sha256": "09cc038afca723a3568e9c56f241595c2ef6350807ab6d345877e76ca9808441"
+  },
+  {
+    "file": "cad-validation.json",
+    "bytes": 8852,
+    "sha256": "39f226231cc35a2e059afb7ce48eea6fe00de54e8fae6bb14189c62098e2b70f"
+  },
+  {
+    "file": "dxf-validation.json",
+    "bytes": 4123,
+    "sha256": "565db1fd07aa47be90c40bb0fb1e4d7d3d8615ff166e7a6710057ae6a363506f"
+  },
+  {
+    "file": "svg-validation.json",
+    "bytes": 121,
+    "sha256": "447f87edf99a0771fab1449cba7de22d6fe214a2e827c5636853010a52f197f9"
+  },
+  {
+    "file": "Детали/01_Основание.dxf",
+    "bytes": 18029,
+    "sha256": "7471e9143bf2ef92a8452f99d576acac4c40083fbda0642989781b9efdf2e581"
+  },
+  {
+    "file": "Детали/01_Основание.step",
+    "bytes": 447425,
+    "sha256": "264e6aadc27475e629ab164caeb9a6471bed1c73940113a4020f1dc32f5bf3c8"
+  },
+  {
+    "file": "Детали/02_Передняя_стенка.dxf",
+    "bytes": 18955,
+    "sha256": "9e49c092e6be7eb96754aa272edbf67ea6190358f25ac1711cc0d4d3b80422b7"
+  },
+  {
+    "file": "Детали/02_Передняя_стенка.step",
+    "bytes": 474783,
+    "sha256": "94b03c7b7fbee95a2c88232c22e3eeeaff508352eef06c55e61c04c449cf78c6"
+  },
+  {
+    "file": "Детали/03_Задняя_стенка.dxf",
+    "bytes": 18955,
+    "sha256": "8a0c190ba722735c863158c6cf92cf9aa834f910bdbc685032f11286a73cb730"
+  },
+  {
+    "file": "Детали/03_Задняя_стенка.step",
+    "bytes": 474759,
+    "sha256": "58ff7a2bf9dda11365cc3c2acb9313e2b1a836c48a5da3118b80fbb9daeee453"
+  },
+  {
+    "file": "Детали/04_Левый_торец.dxf",
+    "bytes": 15278,
+    "sha256": "724f5c9799bc4faffc662947d170800baacb52f63f4e487d75033be829ac8b54"
+  },
+  {
+    "file": "Детали/04_Левый_торец.step",
+    "bytes": 187279,
+    "sha256": "95fbd94d068a02287155c6e4ec3f2c73626e91b0e291785df4f38a55cfada6f1"
+  },
+  {
+    "file": "Детали/05_Правый_торец.dxf",
+    "bytes": 15278,
+    "sha256": "3b08acdada8ac09868beb0a81e8c2114118d87c0ba1a4ea7ebc12ccfd70e4fcf"
+  },
+  {
+    "file": "Детали/05_Правый_торец.step",
+    "bytes": 187294,
+    "sha256": "6102c73baaf73ac6cf0c2f31a006d057ad648a069401989d53b8e608b7f710a4"
+  }
+]

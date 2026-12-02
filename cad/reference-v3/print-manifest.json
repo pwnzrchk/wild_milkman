@@ -1,0 +1,26 @@
+[
+  {
+    "file": "print/fork-v3.stl",
+    "quantity": 1,
+    "units": "mm",
+    "sha256": "6d1ddee6918501cb32e7207aa856e25194f2520f75d706a42f4e8cdc900d10eb"
+  },
+  {
+    "file": "print/roller-v3.stl",
+    "quantity": 1,
+    "units": "mm",
+    "sha256": "151a2fad55a38a05c5285bb5264a774a8a6759210a02431e68a2478dd90605bf"
+  },
+  {
+    "file": "print/axle-v3.stl",
+    "quantity": 1,
+    "units": "mm",
+    "sha256": "cd8dcce31edbdad787a9e9c0483a93e4888e12f962a0f3dbb5abc40cbfe83532"
+  },
+  {
+    "file": "print/washer-v3.stl",
+    "quantity": 2,
+    "units": "mm",
+    "sha256": "f738f81f1bee8d04956eb46787db9534135c73de8ae76911fbf7afb596c4247d"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "saved_file": "/Users/pwnzrchk/Documents/ChatGPT/molo4nik/cad/reference-v3/butter-spreader-reference-v3.FCStd",
+  "production_geometry": [
+    {
+      "part": "Fork",
+      "geometry_difference_mm3": 0.0
+    },
+    {
+      "part": "Roller",
+      "geometry_difference_mm3": 0.0
+    },
+    {
+      "part": "Axle",
+      "geometry_difference_mm3": 0.0
+    },
+    {
+      "part": "WasherLeft",
+      "geometry_difference_mm3": 0.0
+    }
+  ],
+  "external_expressions": [],
+  "bodies": 11
+}

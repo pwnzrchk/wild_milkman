@@ -1,0 +1,32 @@
+{
+  "objects": 197,
+  "invalid_shapes": [],
+  "original_tray_part_overlaps": [],
+  "positions": [
+    {
+      "extension_mm": 0,
+      "roller_x_mm": 125.0
+    },
+    {
+      "extension_mm": 25,
+      "roller_x_mm": 100.0
+    },
+    {
+      "extension_mm": 50,
+      "roller_x_mm": 75.0
+    },
+    {
+      "extension_mm": 75,
+      "roller_x_mm": 50.0
+    },
+    {
+      "extension_mm": 100,
+      "roller_x_mm": 25.0
+    }
+  ],
+  "selected_motion_collisions": [],
+  "closed_lid_to_butter_gap_mm": 0.0,
+  "pass_roller_center_x_mm": 25.0,
+  "electronics_envelope_overlaps": [],
+  "limits": "Selected nominal poses and modeled shapes only; not hardware, force, thermal or full continuous-sweep validation."
+}

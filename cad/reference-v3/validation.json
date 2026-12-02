@@ -1,0 +1,267 @@
+{
+  "errors": [],
+  "native_history": {
+    "sketches": 32,
+    "all_sketches_fully_constrained": true,
+    "block_constraints": 0
+  },
+  "bodies": [
+    {
+      "name": "Fork",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 47989.47798193394
+    },
+    {
+      "name": "Roller",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 27567.475535250436
+    },
+    {
+      "name": "Axle",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 4221.44518776403
+    },
+    {
+      "name": "WasherLeft",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 76.78052445373456
+    },
+    {
+      "name": "WasherRight",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 76.78052445373454
+    },
+    {
+      "name": "Bottom",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 154182.63157894753
+    },
+    {
+      "name": "Front",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 66377.25563909778
+    },
+    {
+      "name": "Rear",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 66377.25563909778
+    },
+    {
+      "name": "Left",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 28164.42857142857
+    },
+    {
+      "name": "Right",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 28164.428571428558
+    }
+  ],
+  "no_rails": true,
+  "motion_checks": [
+    {
+      "stroke_mm": 0,
+      "fork_to_casing_gap_mm": 2.0,
+      "overlaps": [],
+      "roller_axis": [
+        119.0,
+        60,
+        25
+      ]
+    },
+    {
+      "stroke_mm": 25,
+      "fork_to_casing_gap_mm": 27.0,
+      "overlaps": [],
+      "roller_axis": [
+        94.0,
+        60,
+        25
+      ]
+    },
+    {
+      "stroke_mm": 50,
+      "fork_to_casing_gap_mm": 52.0,
+      "overlaps": [],
+      "roller_axis": [
+        69.0,
+        60,
+        25
+      ]
+    },
+    {
+      "stroke_mm": 75,
+      "fork_to_casing_gap_mm": 77.0,
+      "overlaps": [],
+      "roller_axis": [
+        44.0,
+        60,
+        25
+      ]
+    },
+    {
+      "stroke_mm": 100,
+      "fork_to_casing_gap_mm": 102.0,
+      "overlaps": [],
+      "roller_axis": [
+        19.0,
+        60,
+        25
+      ]
+    }
+  ],
+  "closed_lid_at_park": [
+    {
+      "part": "Fork",
+      "overlap_mm3": 0.0,
+      "distance_mm": 1.0
+    },
+    {
+      "part": "Roller",
+      "overlap_mm3": 0.0,
+      "distance_mm": 1.0
+    },
+    {
+      "part": "Axle",
+      "overlap_mm3": 0.0,
+      "distance_mm": 5.348831648126534
+    },
+    {
+      "part": "WasherLeft",
+      "overlap_mm3": 0.0,
+      "distance_mm": 5.048762224545736
+    },
+    {
+      "part": "WasherRight",
+      "overlap_mm3": 0.0,
+      "distance_mm": 5.048762224545736
+    },
+    {
+      "part": "ActuatorRod",
+      "overlap_mm3": 0.0,
+      "distance_mm": 27.37243138634199
+    },
+    {
+      "part": "MountBolt",
+      "overlap_mm3": 0.0,
+      "distance_mm": 32.0
+    },
+    {
+      "part": "MountBottomWasher",
+      "overlap_mm3": 0.0,
+      "distance_mm": 31.0
+    },
+    {
+      "part": "MountWasher",
+      "overlap_mm3": 0.0,
+      "distance_mm": 38.900514135419854
+    },
+    {
+      "part": "MountNut",
+      "overlap_mm3": 0.0,
+      "distance_mm": 40.66952175769959
+    },
+    {
+      "part": "AxleCotter",
+      "overlap_mm3": 0.0,
+      "distance_mm": 3.612322551231788
+    }
+  ],
+  "electronics_to_panels": [],
+  "rod_axis_height_mm": 40.0,
+  "roller_axis_height_mm": 25,
+  "assumed_actuator_lift_mm": 15,
+  "minimum_measured_rod_exposure_mm": 25,
+  "fork_under_rod_length_mm": 23,
+  "clearance_at_minimum_exposure_mm": 2,
+  "native_enclosure_included": true,
+  "physical_fit_tested": false,
+  "strength_rated": false,
+  "actuator_case_dimensions_measured": false,
+  "actuator_supports_manufacturing_ready": false,
+  "rod_anti_rotation_verified": false,
+  "integration": {
+    "removed_objects": [
+      "GuideFront",
+      "GuideSupportFront10",
+      "GuideSupportFront160",
+      "GuideRear",
+      "GuideSupportRear10",
+      "GuideSupportRear160",
+      "GuideAssembly",
+      "Roller",
+      "RollerAxle",
+      "ForkCrossbar",
+      "ForkFront",
+      "GuideSleeveFront",
+      "SleeveLinkFront",
+      "ForkRear",
+      "GuideSleeveRear",
+      "SleeveLinkRear",
+      "FrontEye",
+      "FrontPin",
+      "RollerCarriage",
+      "ActuatorRod",
+      "BayFront",
+      "BayRear",
+      "BayLeft",
+      "BayRight",
+      "UpperSupportBeam5",
+      "BayPost5__8",
+      "BayPost5_126",
+      "UpperSupportBeam340",
+      "BayPost340__8",
+      "BayPost340_126",
+      "BayBottomJointed",
+      "ElectronicsBay",
+      "BayBottom",
+      "BayJointOriginals",
+      "TopLayoutSketch",
+      "LayoutSketches"
+    ],
+    "upper_geometry_difference_mm3": {
+      "TrayBase": 0.0,
+      "TrayFront": 0.0,
+      "TrayRear": 0.0,
+      "TrayEnd": 0.0
+    },
+    "v3_sheet": "Dimensions",
+    "enclosure_sheet": "Dimensions001"
+  },
+  "print_parts": [
+    {
+      "file": "print/fork-v3.stl",
+      "quantity": 1,
+      "units": "mm",
+      "sha256": "6d1ddee6918501cb32e7207aa856e25194f2520f75d706a42f4e8cdc900d10eb"
+    },
+    {
+      "file": "print/roller-v3.stl",
+      "quantity": 1,
+      "units": "mm",
+      "sha256": "151a2fad55a38a05c5285bb5264a774a8a6759210a02431e68a2478dd90605bf"
+    },
+    {
+      "file": "print/axle-v3.stl",
+      "quantity": 1,
+      "units": "mm",
+      "sha256": "cd8dcce31edbdad787a9e9c0483a93e4888e12f962a0f3dbb5abc40cbfe83532"
+    },
+    {
+      "file": "print/washer-v3.stl",
+      "quantity": 2,
+      "units": "mm",
+      "sha256": "f738f81f1bee8d04956eb46787db9534135c73de8ae76911fbf7afb596c4247d"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "errors": [],
+  "sampled_center_x_mm": [
+    36.5,
+    46.5,
+    56.5,
+    66.5,
+    76.5,
+    86.5,
+    96.5,
+    106.5,
+    116.5,
+    126.5,
+    136.5
+  ],
+  "actual_travel_mm": 100.0,
+  "front_hard_stop_center_mm": 36,
+  "rear_hard_stop_center_mm": 143,
+  "intentional_axle_cap_diametral_interference_mm": 0.1,
+  "limits": "Nominal prototype geometry only; not actuator force, thermal, wear or actual board fit validation."
+}

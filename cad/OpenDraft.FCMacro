@@ -1,0 +1,19 @@
+import FreeCAD as App
+import FreeCADGui as Gui
+from pathlib import Path
+root=Path('/Users/pwnzrchk/Documents/ChatGPT/molo4nik/cad')
+path=str(root/'butter-spreader-draft.FCStd')
+doc=next((d for d in App.listDocuments().values() if d.FileName==path),None)
+if doc is None:
+    doc=App.openDocument(path)
+App.setActiveDocument(doc.Name)
+exec(compile((root/'apply_appearance.py').read_text(),'apply_appearance.py','exec'),globals())
+POSE='open'
+exec(compile((root/'set_pose.py').read_text(),'set_pose.py','exec'),globals())
+Gui.activeDocument().activeView().viewAxonometric()
+Gui.activeDocument().activeView().fitAll()
+doc.recompute()
+doc.save()
+Gui.activateWorkbench('FreeCADMCPAddonWorkbench')
+Gui.runCommand('Start_RPC_Server')
+print('Draft model opened; existing MCP server restarted')

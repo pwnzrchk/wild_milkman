@@ -1,0 +1,217 @@
+{
+  "errors": [],
+  "body_count": 5,
+  "sketch_count": 17,
+  "all_sketches_fully_constrained": true,
+  "block_constraints": 0,
+  "outer_dimensions_mm": [
+    360.0,
+    150.0,
+    65.0
+  ],
+  "geometry_difference_mm3": {
+    "Bottom": 0.0,
+    "Front": 0.0,
+    "Rear": 0.0,
+    "Left": 0.0,
+    "Right": 0.0
+  },
+  "feature_tree": {
+    "Bottom": [
+      {
+        "name": "BottomBaseSketch",
+        "type": "Sketcher::SketchObject",
+        "label": "Дно | 01 Заготовка — размерный прямоугольник"
+      },
+      {
+        "name": "BottomPad",
+        "type": "PartDesign::Pad",
+        "label": "Дно | 02 Заготовка — выдавливание толщины фанеры"
+      },
+      {
+        "name": "BottomLongJointsSketch",
+        "type": "Sketcher::SketchObject",
+        "label": "Дно | 03 Пазы под длинные стенки — эскиз"
+      },
+      {
+        "name": "BottomLongJoints",
+        "type": "PartDesign::Pocket",
+        "label": "Дно | 03 Пазы под длинные стенки — вырезать насквозь"
+      },
+      {
+        "name": "BottomShortJointsSketch",
+        "type": "Sketcher::SketchObject",
+        "label": "Дно | 04 Пазы под торцевые стенки — эскиз"
+      },
+      {
+        "name": "BottomShortJoints",
+        "type": "PartDesign::Pocket",
+        "label": "Дно | 04 Пазы под торцевые стенки — вырезать насквозь"
+      }
+    ],
+    "Front": [
+      {
+        "name": "FrontBaseSketch",
+        "type": "Sketcher::SketchObject",
+        "label": "Передняя стенка | 01 Заготовка — размерный прямоугольник"
+      },
+      {
+        "name": "FrontPad",
+        "type": "PartDesign::Pad",
+        "label": "Передняя стенка | 02 Заготовка — выдавливание толщины фанеры"
+      },
+      {
+        "name": "FrontLowerJointsSketch",
+        "type": "Sketcher::SketchObject",
+        "label": "Передняя стенка | 03 Нижние пазы — оставить ответные шипы — эскиз"
+      },
+      {
+        "name": "FrontLowerJoints",
+        "type": "PartDesign::Pocket",
+        "label": "Передняя стенка | 03 Нижние пазы — оставить ответные шипы — вырезать насквозь"
+      },
+      {
+        "name": "FrontCornerJointsSketch",
+        "type": "Sketcher::SketchObject",
+        "label": "Передняя стенка | 04 Ответные пазы углов — эскиз"
+      },
+      {
+        "name": "FrontCornerJoints",
+        "type": "PartDesign::Pocket",
+        "label": "Передняя стенка | 04 Ответные пазы углов — вырезать насквозь"
+      },
+      {
+        "name": "FrontVentSketch",
+        "type": "Sketcher::SketchObject",
+        "label": "Передняя стенка | 05 Одна вентиляционная прорезь — эскиз"
+      },
+      {
+        "name": "FrontVent",
+        "type": "PartDesign::Pocket",
+        "label": "Передняя стенка | 05 Одна вентиляционная прорезь — вырезать насквозь"
+      },
+      {
+        "name": "FrontVentPattern",
+        "type": "PartDesign::LinearPattern",
+        "label": "Передняя стенка | 06 Вентиляция — линейный массив прорезей"
+      }
+    ],
+    "Rear": [
+      {
+        "name": "RearBaseSketch",
+        "type": "Sketcher::SketchObject",
+        "label": "Задняя стенка | 01 Заготовка — размерный прямоугольник"
+      },
+      {
+        "name": "RearPad",
+        "type": "PartDesign::Pad",
+        "label": "Задняя стенка | 02 Заготовка — выдавливание толщины фанеры"
+      },
+      {
+        "name": "RearLowerJointsSketch",
+        "type": "Sketcher::SketchObject",
+        "label": "Задняя стенка | 03 Нижние пазы — оставить ответные шипы — эскиз"
+      },
+      {
+        "name": "RearLowerJoints",
+        "type": "PartDesign::Pocket",
+        "label": "Задняя стенка | 03 Нижние пазы — оставить ответные шипы — вырезать насквозь"
+      },
+      {
+        "name": "RearCornerJointsSketch",
+        "type": "Sketcher::SketchObject",
+        "label": "Задняя стенка | 04 Ответные пазы углов — эскиз"
+      },
+      {
+        "name": "RearCornerJoints",
+        "type": "PartDesign::Pocket",
+        "label": "Задняя стенка | 04 Ответные пазы углов — вырезать насквозь"
+      },
+      {
+        "name": "RearVentSketch",
+        "type": "Sketcher::SketchObject",
+        "label": "Задняя стенка | 05 Одна вентиляционная прорезь — эскиз"
+      },
+      {
+        "name": "RearVent",
+        "type": "PartDesign::Pocket",
+        "label": "Задняя стенка | 05 Одна вентиляционная прорезь — вырезать насквозь"
+      },
+      {
+        "name": "RearVentPattern",
+        "type": "PartDesign::LinearPattern",
+        "label": "Задняя стенка | 06 Вентиляция — линейный массив прорезей"
+      }
+    ],
+    "Left": [
+      {
+        "name": "LeftBaseSketch",
+        "type": "Sketcher::SketchObject",
+        "label": "Левый торец | 01 Заготовка — размерный прямоугольник"
+      },
+      {
+        "name": "LeftPad",
+        "type": "PartDesign::Pad",
+        "label": "Левый торец | 02 Заготовка — выдавливание толщины фанеры"
+      },
+      {
+        "name": "LeftLowerJointsSketch",
+        "type": "Sketcher::SketchObject",
+        "label": "Левый торец | 03 Нижние пазы — оставить ответные шипы — эскиз"
+      },
+      {
+        "name": "LeftLowerJoints",
+        "type": "PartDesign::Pocket",
+        "label": "Левый торец | 03 Нижние пазы — оставить ответные шипы — вырезать насквозь"
+      },
+      {
+        "name": "LeftCornerJointsSketch",
+        "type": "Sketcher::SketchObject",
+        "label": "Левый торец | 04 Ответные пазы углов — эскиз"
+      },
+      {
+        "name": "LeftCornerJoints",
+        "type": "PartDesign::Pocket",
+        "label": "Левый торец | 04 Ответные пазы углов — вырезать насквозь"
+      }
+    ],
+    "Right": [
+      {
+        "name": "RightBaseSketch",
+        "type": "Sketcher::SketchObject",
+        "label": "Правый торец | 01 Заготовка — размерный прямоугольник"
+      },
+      {
+        "name": "RightPad",
+        "type": "PartDesign::Pad",
+        "label": "Правый торец | 02 Заготовка — выдавливание толщины фанеры"
+      },
+      {
+        "name": "RightLowerJointsSketch",
+        "type": "Sketcher::SketchObject",
+        "label": "Правый торец | 03 Нижние пазы — оставить ответные шипы — эскиз"
+      },
+      {
+        "name": "RightLowerJoints",
+        "type": "PartDesign::Pocket",
+        "label": "Правый торец | 03 Нижние пазы — оставить ответные шипы — вырезать насквозь"
+      },
+      {
+        "name": "RightCornerJointsSketch",
+        "type": "Sketcher::SketchObject",
+        "label": "Правый торец | 04 Ответные пазы углов — эскиз"
+      },
+      {
+        "name": "RightCornerJoints",
+        "type": "PartDesign::Pocket",
+        "label": "Правый торец | 04 Ответные пазы углов — вырезать насквозь"
+      }
+    ]
+  },
+  "parameter_rebuild_checks": [
+    "CaseLength: 360 -> 370 -> 360 mm",
+    "CaseWidth: 150 -> 160 -> 150 mm",
+    "CaseHeight: 65 -> 70 -> 65 mm",
+    "Thickness: 3 -> 3.2 -> 3 mm"
+  ]
+}

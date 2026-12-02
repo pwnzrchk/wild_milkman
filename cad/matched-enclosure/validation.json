@@ -1,0 +1,160 @@
+{
+  "errors": [],
+  "production_bodies": 6,
+  "sketches": 23,
+  "all_sketches_fully_constrained": true,
+  "imported_production_solids": 0,
+  "block_constraints": 0,
+  "upper_lower_length_mm": 353.0,
+  "base_width_mm": 150.0,
+  "body_height_to_upper_mm": 65.0,
+  "side_gaps_to_inner_walls_mm": [
+    8.999999999999986,
+    11.999999999999972
+  ],
+  "end_wall_inset_mm": 6.0,
+  "top_tenon_checks": [
+    {
+      "end": "Left",
+      "tab": "TopTab1",
+      "tenon_volume_mm3": 162.00000000000003,
+      "upper_overlap_mm3": 0.0,
+      "shoulder_stop_mm3": 26.099999999997443
+    },
+    {
+      "end": "Left",
+      "tab": "TopTab2",
+      "tenon_volume_mm3": 161.9999999999998,
+      "upper_overlap_mm3": 0.0,
+      "shoulder_stop_mm3": 26.099999999997443
+    },
+    {
+      "end": "Right",
+      "tab": "TopTab1",
+      "tenon_volume_mm3": 162.00000000000003,
+      "upper_overlap_mm3": 0.0,
+      "shoulder_stop_mm3": 24.299999999998256
+    },
+    {
+      "end": "Right",
+      "tab": "TopTab2",
+      "tenon_volume_mm3": 161.99999999999977,
+      "upper_overlap_mm3": 0.0,
+      "shoulder_stop_mm3": 24.299999999998256
+    }
+  ],
+  "panel_overlaps": [
+    {
+      "a": "Bottom",
+      "b": "Front",
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "Bottom",
+      "b": "Rear",
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "Bottom",
+      "b": "Left",
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "Bottom",
+      "b": "Right",
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "Bottom",
+      "b": "Upper",
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "Front",
+      "b": "Rear",
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "Front",
+      "b": "Left",
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "Front",
+      "b": "Right",
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "Front",
+      "b": "Upper",
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "Rear",
+      "b": "Left",
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "Rear",
+      "b": "Right",
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "Rear",
+      "b": "Upper",
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "Left",
+      "b": "Right",
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "Left",
+      "b": "Upper",
+      "volume_mm3": 0.0
+    },
+    {
+      "a": "Right",
+      "b": "Upper",
+      "volume_mm3": 0.0
+    }
+  ],
+  "original_upper_outline_difference_mm3": 0.0,
+  "laser_kerf_compensation_mm": 0,
+  "fit_clearance_per_side_mm": 0.0,
+  "verification_scope": "Nominal CAD only; no physical fit or strength test",
+  "parameter_rebuild_checks": [
+    {
+      "parameter": "CaseLength",
+      "test_value": "363 mm"
+    },
+    {
+      "parameter": "CaseWidth",
+      "test_value": "156 mm"
+    },
+    {
+      "parameter": "CaseHeight",
+      "test_value": "70 mm"
+    },
+    {
+      "parameter": "FitClearance",
+      "test_value": "0.1 mm"
+    }
+  ],
+  "source_file_unchanged": true,
+  "original_upper_bounds_mm": [
+    -3,
+    350,
+    0,
+    123,
+    -3,
+    0
+  ],
+  "exports": {
+    "flat_file": "/Users/pwnzrchk/Documents/ChatGPT/molo4nik/cad/matched-enclosure/lower-enclosure-matched-flat.FCStd",
+    "dxf_file": "/Users/pwnzrchk/Documents/ChatGPT/molo4nik/cad/matched-enclosure/lower-enclosure-matched.dxf",
+    "panels": 6,
+    "closed_contours": 64
+  }
+}

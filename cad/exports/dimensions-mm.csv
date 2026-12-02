@@ -1,0 +1,8 @@
+parameter,value_mm
+LidLength,40.0
+LidWidth,110.0
+LidThickness,6.0
+LidFlagThickness,2.0
+LidFlagWidth,4.0
+LidFlagDrop,8.0
+LidFlagReach,17.0

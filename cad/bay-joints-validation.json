@@ -1,0 +1,26 @@
+{
+  "outer_dimensions_mm": [
+    360.0,
+    150.0,
+    65.0
+  ],
+  "inner_clear_dimensions_mm": [
+    354.0,
+    144.0,
+    62.0
+  ],
+  "plywood_mm": 3,
+  "panel_solids": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "nominal_geometry_difference_mm3": {
+    "missing": 0.0,
+    "added": 0.0
+  },
+  "errors": [],
+  "note": "Nominal mating geometry only. Laser kerf, plywood variation and physical assembly have not been validated."
+}

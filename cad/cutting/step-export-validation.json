@@ -1,0 +1,13 @@
+{
+  "file": "lower-enclosure-solids.step",
+  "valid": true,
+  "solids": 5,
+  "sketch_curve_sets": 0,
+  "source_unchanged": true,
+  "layout_bounds_mm": [
+    520.0,
+    300.0,
+    3.0
+  ],
+  "note": "Solid geometry only; native FreeCAD sketch constraints do not transfer to KOMPAS."
+}

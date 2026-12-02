@@ -1,0 +1,197 @@
+{
+  "units": "mm",
+  "parts": [
+    {
+      "part": "Rail",
+      "label": "Направляющая 190 мм",
+      "quantity": 2,
+      "print_bounds_mm": [
+        190.0,
+        16.0,
+        12.0
+      ],
+      "solid_volume_mm3": 18880.069497551645,
+      "stl_facets": 1724,
+      "stl_closed": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 18880.21484375
+    },
+    {
+      "part": "SupportFront",
+      "label": "Передняя опора направляющей",
+      "quantity": 2,
+      "print_bounds_mm": [
+        24.0,
+        34.0,
+        30.0
+      ],
+      "solid_volume_mm3": 18539.460828250198,
+      "stl_facets": 1820,
+      "stl_closed": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 18539.611328125
+    },
+    {
+      "part": "SupportRear",
+      "label": "Задняя опора направляющей",
+      "quantity": 2,
+      "print_bounds_mm": [
+        24.0,
+        34.0,
+        30.0
+      ],
+      "solid_volume_mm3": 18539.460828250194,
+      "stl_facets": 1820,
+      "stl_closed": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 18539.611328125
+    },
+    {
+      "part": "RailStop",
+      "label": "Съёмный ограничитель рельса",
+      "quantity": 2,
+      "print_bounds_mm": [
+        24.0,
+        22.0,
+        4.0
+      ],
+      "solid_volume_mm3": 2075.6831889245022,
+      "stl_facets": 436,
+      "stl_closed": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 2075.703369140625
+    },
+    {
+      "part": "CarriageFork",
+      "label": "Каретка с вилкой и проушиной",
+      "quantity": 1,
+      "print_bounds_mm": [
+        24.000000000000007,
+        150.0,
+        47.00000000000001
+      ],
+      "solid_volume_mm3": 21200.38784384091,
+      "stl_facets": 1860,
+      "stl_closed": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 21199.482421875
+    },
+    {
+      "part": "Roller",
+      "label": "Валик Ø20 × 100, отверстие Ø4,7",
+      "quantity": 1,
+      "print_bounds_mm": [
+        20.0,
+        20.00000000000002,
+        100.0
+      ],
+      "solid_volume_mm3": 29665.535829072818,
+      "stl_facets": 1260,
+      "stl_closed": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 29647.787109375
+    },
+    {
+      "part": "Axle",
+      "label": "Печатная ось Ø4 — опытная",
+      "quantity": 1,
+      "print_bounds_mm": [
+        8.0,
+        8.0,
+        120.0
+      ],
+      "solid_volume_mm3": 1583.3626974092554,
+      "stl_facets": 836,
+      "stl_closed": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 1582.42138671875
+    },
+    {
+      "part": "AxleCap",
+      "label": "Колпачок оси — фрикционная посадка",
+      "quantity": 1,
+      "print_bounds_mm": [
+        8.0,
+        8.000000000000004,
+        8.0
+      ],
+      "solid_volume_mm3": 330.4484232678423,
+      "stl_facets": 836,
+      "stl_closed": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 330.25079345703125
+    },
+    {
+      "part": "SensorStand",
+      "label": "Основание держателя датчика",
+      "quantity": 2,
+      "print_bounds_mm": [
+        45.0,
+        32.0,
+        34.0
+      ],
+      "solid_volume_mm3": 11297.932755698008,
+      "stl_facets": 1788,
+      "stl_closed": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 11298.00390625
+    },
+    {
+      "part": "SensorShelf",
+      "label": "Полка датчика с регулировкой высоты",
+      "quantity": 2,
+      "print_bounds_mm": [
+        45.0,
+        35.0,
+        18.0
+      ],
+      "solid_volume_mm3": 6665.491161235756,
+      "stl_facets": 1740,
+      "stl_closed": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 6665.572265625
+    },
+    {
+      "part": "SensorClamp",
+      "label": "Прижим платы датчика",
+      "quantity": 4,
+      "print_bounds_mm": [
+        12.0,
+        8.0,
+        4.0
+      ],
+      "solid_volume_mm3": 299.68318892450196,
+      "stl_facets": 444,
+      "stl_closed": true,
+      "stl_components": 1,
+      "stl_volume_mm3": 299.705078125
+    }
+  ],
+  "source_sha256": "a300ecd2b8c591d21dde0c0923f92c165ccacbee4363bb087e13a5398456796d",
+  "configuration": {
+    "RailLength": 190,
+    "RailSpacing": 132,
+    "RailFrontY": -6,
+    "RailBaseHeight": 30,
+    "Travel": 100,
+    "StartCenter": 36.5,
+    "SlidingClearance": 0.35,
+    "RollerDiameter": 20,
+    "RollerLength": 100,
+    "RollerAxisHeight": 25,
+    "AxleDiameter": 4,
+    "RollerBoreDiameter": 4.7,
+    "ForkBoreDiameter": 4.5,
+    "SupportLength": 24,
+    "SupportHeight": 30,
+    "WallHeight": 13,
+    "PlywoodThickness": 3,
+    "WallClearance": 0.3,
+    "UpperWidth": 115,
+    "UpperLength": 348,
+    "ActuatorPinBore": 6.5,
+    "PCBThickness": 1.6,
+    "SensorShelfHeight": 9
+  },
+  "prototype_only": true
+}

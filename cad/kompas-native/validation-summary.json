@@ -1,0 +1,7 @@
+{
+  "native_kompas_execution": "NOT_RUN",
+  "native_m3d_files_created": 0,
+  "portable_unit_tests_passed": 7,
+  "nominal_plan_matches_approved_geometry": true,
+  "required_next_step": "Run RUN_KOMPAS.cmd on Windows with KOMPAS v22+ and inspect build-report.json."
+}

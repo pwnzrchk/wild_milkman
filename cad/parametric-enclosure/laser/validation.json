@@ -1,0 +1,20 @@
+{
+  "units": "mm",
+  "scale": "1:1",
+  "plywood_mm": 3,
+  "panels": 5,
+  "closed_contours": 37,
+  "outer_contours": 5,
+  "inner_contours": 32,
+  "duplicate_contours": 0,
+  "min_panel_distance_mm": 10.0,
+  "layout_bounds_mm": [
+    520.0,
+    300.0
+  ],
+  "native_sketches": 17,
+  "all_native_sketches_fully_constrained": true,
+  "source_unchanged": true,
+  "kerf_compensation_mm": 0,
+  "errors": []
+}

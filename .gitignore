@@ -1,0 +1,22 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.FCBak
+*.FCStd[0-9]*
+*.log
+.env
+
+/clone/
+/obsidian-draft/
+/CHAT_CONTEXT_*.md
+/PROJECT_CONTEXT.md
+/TASKS_CAD_*.md
+/Контекст чата — история проектирования.md
+/part-preview.png
+
+/cad/kompas-native/_vendor-cache/
+/cad/kompas-native/output/
+/cad/windows-kompas-kit/
+/cad/Windows_KOMPAS_Kit.zip
+/cad/laser-clean/*_исправлено/
+/cad/references/esp32-s3-reference.*

@@ -1,0 +1,378 @@
+{
+  "source_file": "/Users/pwnzrchk/Documents/ChatGPT/molo4nik/cad/flush-enclosure/lower-enclosure-flat.FCStd",
+  "source_sha256": "16a315dfa289edc597baa11616f6cec787b589215d6eb6bf1039ceaef734d3bb",
+  "final_solids": 5,
+  "source_final_tips": {
+    "Bottom": "BottomEndMortises",
+    "Front": "FrontVents",
+    "Rear": "RearVents",
+    "Left": "LeftUpperSeat",
+    "Right": "RightUpperSeat"
+  },
+  "all_panels_xy": true,
+  "thickness_mm": 3,
+  "groups_in_clean_freecad": 0,
+  "through_hole_probes": 54,
+  "hole_checks": [
+    {
+      "panel": "BasePanel",
+      "hole": 0,
+      "tool_volume_mm3": 137.999999997,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "BasePanel",
+      "hole": 1,
+      "tool_volume_mm3": 137.999999997,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "BasePanel",
+      "hole": 2,
+      "tool_volume_mm3": 138.000000006,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "BasePanel",
+      "hole": 3,
+      "tool_volume_mm3": 137.999999997,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "BasePanel",
+      "hole": 4,
+      "tool_volume_mm3": 137.999999997,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "BasePanel",
+      "hole": 5,
+      "tool_volume_mm3": 138.000000006,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "BasePanel",
+      "hole": 6,
+      "tool_volume_mm3": 137.999999997,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "BasePanel",
+      "hole": 7,
+      "tool_volume_mm3": 137.99999999700012,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "BasePanel",
+      "hole": 8,
+      "tool_volume_mm3": 137.999999997,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "BasePanel",
+      "hole": 9,
+      "tool_volume_mm3": 137.99999999700012,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "FrontWall",
+      "hole": 0,
+      "tool_volume_mm3": 83.5714285650001,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "FrontWall",
+      "hole": 1,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "FrontWall",
+      "hole": 2,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "FrontWall",
+      "hole": 3,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "FrontWall",
+      "hole": 4,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "FrontWall",
+      "hole": 5,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "FrontWall",
+      "hole": 6,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "FrontWall",
+      "hole": 7,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "FrontWall",
+      "hole": 8,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "FrontWall",
+      "hole": 9,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "FrontWall",
+      "hole": 10,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "FrontWall",
+      "hole": 11,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "FrontWall",
+      "hole": 12,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "FrontWall",
+      "hole": 13,
+      "tool_volume_mm3": 83.5714285650001,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "FrontWall",
+      "hole": 14,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "FrontWall",
+      "hole": 15,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "FrontWall",
+      "hole": 16,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "FrontWall",
+      "hole": 17,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "FrontWall",
+      "hole": 18,
+      "tool_volume_mm3": 83.57142857400027,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "FrontWall",
+      "hole": 19,
+      "tool_volume_mm3": 83.5714285650001,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "FrontWall",
+      "hole": 20,
+      "tool_volume_mm3": 83.57142857400027,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "FrontWall",
+      "hole": 21,
+      "tool_volume_mm3": 83.5714285650001,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "RearWall",
+      "hole": 0,
+      "tool_volume_mm3": 83.5714285650001,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "RearWall",
+      "hole": 1,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "RearWall",
+      "hole": 2,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "RearWall",
+      "hole": 3,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "RearWall",
+      "hole": 4,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "RearWall",
+      "hole": 5,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "RearWall",
+      "hole": 6,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "RearWall",
+      "hole": 7,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "RearWall",
+      "hole": 8,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "RearWall",
+      "hole": 9,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "RearWall",
+      "hole": 10,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "RearWall",
+      "hole": 11,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "RearWall",
+      "hole": 12,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "RearWall",
+      "hole": 13,
+      "tool_volume_mm3": 83.5714285650001,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "RearWall",
+      "hole": 14,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "RearWall",
+      "hole": 15,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "RearWall",
+      "hole": 16,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "RearWall",
+      "hole": 17,
+      "tool_volume_mm3": 225.0,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "RearWall",
+      "hole": 18,
+      "tool_volume_mm3": 83.57142857400027,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "RearWall",
+      "hole": 19,
+      "tool_volume_mm3": 83.57142856499985,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "RearWall",
+      "hole": 20,
+      "tool_volume_mm3": 83.57142857400027,
+      "source_material_in_hole_mm3": 0.0
+    },
+    {
+      "panel": "RearWall",
+      "hole": 21,
+      "tool_volume_mm3": 83.57142856499985,
+      "source_material_in_hole_mm3": 0.0
+    }
+  ],
+  "step": {
+    "solids": 5,
+    "free_sketch_curve_sets": 0,
+    "unicode_encoding": "STEP X2 UTF-16BE",
+    "product_records": 6,
+    "file_schema": "'CONFIG_CONTROL_DESIGN'"
+  },
+  "step_volume_error_mm3": 8.149072527885437e-10,
+  "step_name_roundtrip": {
+    "expected": [
+      "Основание",
+      "Передняя стенка",
+      "Задняя стенка",
+      "Левый торец",
+      "Правый торец"
+    ],
+    "imported_labels": [
+      "Основание",
+      "Передняя стенка",
+      "Задняя стенка",
+      "Левый торец",
+      "Правый торец",
+      "Нижний корпус",
+      "Начало координат001",
+      "Ось X",
+      "Ось Y",
+      "Ось Z",
+      "Плоскость XY",
+      "Плоскость XZ",
+      "Плоскость YZ",
+      "Начало координат"
+    ]
+  },
+  "coreldraw_import_tested": false,
+  "solidworks_import_tested": false,
+  "physical_fit_tested": false
+}

@@ -1,0 +1,16 @@
+{
+  "length": 360.0,
+  "width": 150.0,
+  "height": 65.0,
+  "thickness": 3.0,
+  "long_segments": 19,
+  "short_segments": 9,
+  "corner_segments": 7,
+  "cut_margin": 1.0,
+  "vent_width": 5.0,
+  "vent_height": 15.0,
+  "vent_first_x": 35.0,
+  "vent_bottom": 17.0,
+  "vent_pitch": 12.0,
+  "vent_count": 16
+}

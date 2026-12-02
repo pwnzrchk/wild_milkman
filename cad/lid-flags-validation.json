@@ -1,0 +1,26 @@
+{
+  "engagement_mm3": [
+    [
+      "Closed",
+      0,
+      36.8
+    ],
+    [
+      "Open",
+      0,
+      36.8
+    ],
+    [
+      "Closed",
+      95,
+      0.0
+    ],
+    [
+      "Open",
+      95,
+      0.0
+    ]
+  ],
+  "errors": [],
+  "limits": "Sampled angles and stroke positions; nominal sensor geometry only."
+}
