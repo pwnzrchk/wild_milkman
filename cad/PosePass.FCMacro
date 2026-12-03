@@ -1,2 +1,0 @@
-POSE='pass'
-exec(open('/Users/pwnzrchk/Documents/ChatGPT/molo4nik/cad/set_pose.py',encoding='utf-8').read())

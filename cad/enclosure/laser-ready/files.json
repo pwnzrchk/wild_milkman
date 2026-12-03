@@ -1,0 +1,102 @@
+[
+  {
+    "file": "enclosure-lower.FCStd",
+    "bytes": 96142,
+    "sha256": "939c6a506eecd642349c2340001a0f14a24d5f66b969583abc5dfb44efb652f4"
+  },
+  {
+    "file": "enclosure-lower.step",
+    "bytes": 1843369,
+    "sha256": "7d808fa04309c679d9570f27caed9f72988822bcaa71907fac5d3452157ff3d0"
+  },
+  {
+    "file": "enclosure-cut.dxf",
+    "bytes": 31066,
+    "sha256": "8b64aa37cef7a1c44e5cac8592fc3f8d34dc075a6249b2aa99ddbe59bae74fc0"
+  },
+  {
+    "file": "enclosure-cut.svg",
+    "bytes": 15340,
+    "sha256": "35ec5a61da4144ae8cc42399f400bf9509e2f65465aa8631ca58815c58eefeb1"
+  },
+  {
+    "file": "panels-layout.png",
+    "bytes": 94909,
+    "sha256": "76c10c37637b946e635c744b0a9716df47c64db0a2d3a48c2fc3d01eef097623"
+  },
+  {
+    "file": "slots-check.png",
+    "bytes": 57456,
+    "sha256": "bd809bc49a2531861702c043784cf983ec069374ba7c02cbb3c40dfdbb20c9d2"
+  },
+  {
+    "file": "README.md",
+    "bytes": 7906,
+    "sha256": "db383a08c1531154c67165e84c787802ee1c518a1bf2231bf28627f3225a47b2"
+  },
+  {
+    "file": "cad-validation.json",
+    "bytes": 8807,
+    "sha256": "805a21de616977c18bad795ccbd085bf39415149d9a1e6594610ac2253931b23"
+  },
+  {
+    "file": "dxf-validation.json",
+    "bytes": 4023,
+    "sha256": "071704be0dd49e6b99f297185806a64f85cf5ad84d7c2a9a1b2e9f3a835515bc"
+  },
+  {
+    "file": "svg-validation.json",
+    "bytes": 121,
+    "sha256": "447f87edf99a0771fab1449cba7de22d6fe214a2e827c5636853010a52f197f9"
+  },
+  {
+    "file": "panels/panel-bottom.dxf",
+    "bytes": 18029,
+    "sha256": "7471e9143bf2ef92a8452f99d576acac4c40083fbda0642989781b9efdf2e581"
+  },
+  {
+    "file": "panels/panel-bottom.step",
+    "bytes": 447425,
+    "sha256": "264e6aadc27475e629ab164caeb9a6471bed1c73940113a4020f1dc32f5bf3c8"
+  },
+  {
+    "file": "panels/panel-front.dxf",
+    "bytes": 18955,
+    "sha256": "9e49c092e6be7eb96754aa272edbf67ea6190358f25ac1711cc0d4d3b80422b7"
+  },
+  {
+    "file": "panels/panel-front.step",
+    "bytes": 474783,
+    "sha256": "94b03c7b7fbee95a2c88232c22e3eeeaff508352eef06c55e61c04c449cf78c6"
+  },
+  {
+    "file": "panels/panel-rear.dxf",
+    "bytes": 18955,
+    "sha256": "8a0c190ba722735c863158c6cf92cf9aa834f910bdbc685032f11286a73cb730"
+  },
+  {
+    "file": "panels/panel-rear.step",
+    "bytes": 474759,
+    "sha256": "58ff7a2bf9dda11365cc3c2acb9313e2b1a836c48a5da3118b80fbb9daeee453"
+  },
+  {
+    "file": "panels/panel-left.dxf",
+    "bytes": 15278,
+    "sha256": "724f5c9799bc4faffc662947d170800baacb52f63f4e487d75033be829ac8b54"
+  },
+  {
+    "file": "panels/panel-left.step",
+    "bytes": 187279,
+    "sha256": "95fbd94d068a02287155c6e4ec3f2c73626e91b0e291785df4f38a55cfada6f1"
+  },
+  {
+    "file": "panels/panel-right.dxf",
+    "bytes": 15278,
+    "sha256": "3b08acdada8ac09868beb0a81e8c2114118d87c0ba1a4ea7ebc12ccfd70e4fcf"
+  },
+  {
+    "file": "panels/panel-right.step",
+    "bytes": 187294,
+    "sha256": "6102c73baaf73ac6cf0c2f31a006d057ad648a069401989d53b8e608b7f710a4"
+  }
+]

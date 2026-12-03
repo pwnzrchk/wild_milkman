@@ -1,0 +1,20 @@
+import FreeCAD as App
+import FreeCADGui as Gui
+from pathlib import Path
+macro_dir = Path(__file__).resolve().parent
+root = macro_dir.parents[1]
+path=str(root/'assembly/draft/assembly-draft.FCStd')
+doc=next((d for d in App.listDocuments().values() if d.FileName==path),None)
+if doc is None:
+    doc=App.openDocument(path)
+App.setActiveDocument(doc.Name)
+exec(compile((macro_dir/'assembly_apply_colors.py').read_text(),'assembly_apply_colors.py','exec'),globals())
+POSE='open'
+exec(compile((macro_dir/'pose_set_draft.py').read_text(),'pose_set_draft.py','exec'),globals())
+Gui.activeDocument().activeView().viewAxonometric()
+Gui.activeDocument().activeView().fitAll()
+doc.recompute()
+doc.save()
+Gui.activateWorkbench('FreeCADMCPAddonWorkbench')
+Gui.runCommand('Start_RPC_Server')
+print('Draft model opened; existing MCP server restarted')

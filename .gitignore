@@ -14,9 +14,9 @@ __pycache__/
 /Контекст чата — история проектирования.md
 /part-preview.png
 
-/cad/kompas-native/_vendor-cache/
-/cad/kompas-native/output/
-/cad/windows-kompas-kit/
-/cad/Windows_KOMPAS_Kit.zip
-/cad/laser-clean/*_исправлено/
-/cad/references/esp32-s3-reference.*
+/cad/enclosure/kompas/_vendor-cache/
+/cad/enclosure/kompas/output/
+/cad/enclosure/kompas/windows-kit/
+/cad/enclosure/kompas/kompas-windows-kit.zip
+/cad/enclosure/laser-ready/*_исправлено/
+/cad/assembly/draft/references/esp32-s3-reference.*
